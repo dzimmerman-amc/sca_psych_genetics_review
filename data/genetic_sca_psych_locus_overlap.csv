@@ -1,0 +1,7 @@
+gene,evidence_level,psychiatric_evidence,cardiac_evidence
+CACNA1C,Strong,GWAS + Mendelian overlap,Timothy syndrome + QT GWAS
+KCNH2,Moderate,Brain isoform schizophrenia,LQTS gene + drug QT risk
+SCN5A,Moderate,Brugada pattern in schizophrenia,Brugada syndrome gene
+KCNE1,Candidate,Limited,QT GWAS
+HCN4,Candidate,Neuronal pacemaking relevance,ECG trait loci
+ANK2,Candidate,Neuronal scaffolding roles,Arrhythmia associations

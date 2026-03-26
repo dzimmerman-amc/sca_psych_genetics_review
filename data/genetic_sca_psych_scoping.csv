@@ -1,0 +1,6 @@
+source,year,type,title,key_finding,genes_loci,bucket
+CACNA1C_GeneReview,2021,GeneReview,CACNA1C-Related Disorders,Timothy syndrome links neurodevelopment and arrhythmia,CACNA1C,Rare Mendelian overlap
+KCNH2_Apud,2012,Original research,KCNH2 expression schizophrenia,KCNH2 brain isoform linked to schizophrenia,KCNH2,Candidate gene
+KCNH2_Huffaker,2009,Original research,KCNH2 brain isoform,Neuronal repolarization isoform,KCNH2,Candidate gene
+Schizophrenia_Brugada,2025,Genetic analysis,Schizophrenia Brugada overlap,Local genetic correlation evidence,SCN5A,Cross-trait
+QT_Schizophrenia,2014,Original research,QT in schizophrenia,QT prolongation without medication,(phenotype),Phenotype

@@ -1,0 +1,6 @@
+source,year,type,title,key_finding,genes_loci,bucket
+QT_GWAS,2022,GWAS,QT interval GWAS,Identifies loci for cardiac repolarization,KCNH2;CACNA1C,Cardiac GWAS
+Schizophrenia_GWAS,2022,GWAS,Schizophrenia GWAS,250+ loci identified,CACNA1C,Psychiatric GWAS
+Timothy_Syndrome,2021,Review,Timothy syndrome,CACNA1C causes combined cardiac and neuro phenotype,CACNA1C,Mendelian
+Drug_QT,2014,Pharmacogenomics,Drug-induced QT risk,Genetic variants modify QT prolongation risk,KCNH2,Pharmacogenomics
+Brugada_Schizophrenia,2014,Clinical study,Brugada ECG prevalence,Increased Brugada patterns in schizophrenia,SCN5A,Phenotype
